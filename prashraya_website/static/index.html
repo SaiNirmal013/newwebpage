@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prashraya Welfare Foundation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="logo_123.png" alt="Prashraya logo" class="logo" />
+        <div>
+          <h1>Prashraya Welfare Foundation</h1>
+          <small>Empowering lives, building futures</small>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#campaigns">Campaigns</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+        <a href="#donate" class="btn-primary">Donate</a>
+      </nav>
+
+      <button id="menuBtn" class="menu-btn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <h2>Join Aashraya &amp; Let's Serve</h2>
+        <p>A youth-led nonprofit working across states — education, health, women empowerment, environment and more.</p>
+        <div class="hero-actions">
+          <a href="#join" class="btn">Join Today</a>
+          <a href="#donate" class="btn-outline">Donate Now</a>
+        </div>
+
+        <ul class="stats">
+          <li><strong>22+</strong><span>States &amp; UTs</span></li>
+          <li><strong>7M+</strong><span>Lives served</span></li>
+        </ul>
+      </div>
+      <div class="hero-image">
+        <img src="hero.jpg" alt="Volunteers" />
+      </div>
+    </section>
+
+    <section id="about" class="container card">
+      <h3>About Us</h3>
+      <p>Prashraya is a youth-driven organisation focused on education, health and community development. We run campaigns, camps and local projects to uplift vulnerable populations.</p>
+    </section>
+
+    <section id="campaigns" class="container">
+      <h3>Our Campaigns</h3>
+      <div class="grid">
+        <article class="campaign">
+          <img src="campaign1.jpg" alt="Shiksha" />
+          <h4>Shiksha Sponsor Campaign</h4>
+          <p>Support a child's education with monthly sponsorships and local tuition support.</p>
+          <p class="muted">Status: Ongoing</p>
+          <a href="#donate" class="small-btn">Donate</a>
+        </article>
+
+        <article class="campaign">
+          <img src="campaign2.jpg" alt="Environment" />
+          <h4>Paryavaran - Environment</h4>
+          <p>Tree planting drives and awareness sessions in local communities.</p>
+          <p class="muted">Status: Upcoming</p>
+          <a href="#donate" class="small-btn">Donate</a>
+        </article>
+
+        <article class="campaign">
+          <img src="campaign3.jpg" alt="Health" />
+          <h4>Chikitsa - Health Camps</h4>
+          <p>Free health camps and screening in rural areas.</p>
+          <p class="muted">Status: Completed</p>
+          <a href="#donate" class="small-btn">Donate</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="news" class="container card">
+      <h3>In The News</h3>
+      <div class="news-grid">
+        <article>
+          <h4>Restart Edu campaign</h4>
+          <small>21 Sep 2025</small>
+          <p>We restarted the education sponsorship drive in 30 villages.</p>
+        </article>
+        <article>
+          <h4>Pustak Daan Campaign</h4>
+          <small>21 Sep 2025</small>
+          <p>Book donation across schools.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="donate" class="container donate">
+      <h3>Support a Campaign Today</h3>
+      <p>Your contribution goes directly to local teams and campaign work.</p>
+
+      <form id="donationForm" class="form">
+        <label>Email <input type="email" name="email" required /></label>
+        <label>Amount (INR) <input type="number" name="amount" min="1" required /></label>
+        <label>Message (optional) <textarea name="message"></textarea></label>
+        <button type="submit" class="btn-primary">Donate (Demo)</button>
+      </form>
+
+      <p class="muted">This form is a frontend demo. Replace with a secure payment integration (Razorpay/Stripe/Paytm) on the server side.</p>
+    </section>
+
+    <section id="contact" class="container card">
+      <h3>Contact</h3>
+      <p>First Floor, H-27, Shree Shyam Complex, Laxmi Nagar, Delhi - 110092</p>
+      <p>contact@prashraya.org | +91 6264 803 084</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Prashraya Welfare Foundation. All rights reserved.</div>
+      <div>Follow us on social media</div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
